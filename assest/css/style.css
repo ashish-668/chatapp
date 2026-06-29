@@ -22,7 +22,7 @@ section {
 .container {
     min-width: 1440px;
     width: 100%;
-    /* padding: 0px 20px; */
+    padding: 0px 20px;
     margin: 0px auto;
 }
 
@@ -42,6 +42,10 @@ section {
     height: 1007px;
     gap: 134px;
 
+}
+
+.svg-li{
+    cursor: pointer;
 }
 
 .list-box {
@@ -411,21 +415,22 @@ ul {
 
 .btn-btn {
     font-family: "Roboto", sans-serif;
-    font-weight: 515;
+    font-weight: 500;
     font-size: 17px;
-    line-height: 118%;
+    line-height: 100%;
     letter-spacing: 0%;
     text-align: center;
-    color: rgba(255, 255, 255, 1);
-    border: none;
-    background-color: rgba(30, 113, 255, 1);
-    border-radius: 60px;
+    color: rgba(30, 113, 255, 1);
+    border: 1px solid rgba(30, 113, 255, 1);
+    background: transparent;
     padding: 14px 46px 16px 45px;
+    cursor: pointer;
+    border-radius: 60px;
 }
 
 .btn-btn-b {
     font-family: "Roboto", sans-serif;
-    font-weight: 290;
+    font-weight: 500;
     font-size: 17px;
     line-height: 100%;
     letter-spacing: 0%;
@@ -434,6 +439,17 @@ ul {
     border: 1px solid rgba(30, 113, 255, 1);
     padding: 14px 40px 16px 40px;
     border-radius: 60px;
+    cursor: pointer;
+}
+
+.btn-btn:hover {
+color: rgba(255, 255, 255, 1);
+background: rgba(30, 113, 255, 1);
+}
+
+.btn-btn-b:hover {
+color: rgba(255, 255, 255, 1);
+background: rgba(30, 113, 255, 1);
 }
 
 .star-box {
@@ -471,11 +487,17 @@ ul {
 .section-d {
     display: flex;
     justify-content: center;
-    align-items: flex-start;
-    gap: 286px;
+    flex-direction: column;
+    align-items: center;
+    gap:180px ;
     width: 100%;
 }
 
+.flex-box{
+    display: flex;
+    align-items: center;
+    gap: 286px;
+}
 
 .logo-box {
     display: flex;
@@ -526,13 +548,13 @@ ul {
     width: 168px;
 }
 
-.copyright-box{
-    display: flex;
-    align-items: center;
-    justify-content:flex-start;
+ .copyright-box {
+     display: flex;
+    align-items: start;
+    justify-content:start;
     width: 100%;
-    padding: 90px 0px 30px 140px ;
-}
+    padding: 90px 0px 30px 140px;
+} 
 
 .copy-text {
     font-family: "Roboto", sans-serif;
